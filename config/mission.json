@@ -1,0 +1,8 @@
+{
+  "longueur": 20.0,
+  "fin_mission": 19.5,
+  "fuites": [6.3, 13.7],
+  "bruit_parasite": 10.4,
+  "reperes": [0.0, 5.0, 10.0, 15.0, 20.0],
+  "erreur_odometrie": 0.018
+}
