@@ -3,7 +3,7 @@
   <name>mini_submarine</name>
   <version>1.0.0</version>
   <description>Simulation d'un robot d'inspection de canalisations d'eau (detection et localisation de fuites)</description>
-  <maintainer email="yas@example.com">Zemoura Yasmine</maintainer>
+  <maintainer email="yasmine.zemoura1@gmail.com">Zemoura Yasmine</maintainer>
   <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <exec_depend>rclpy</exec_depend>
