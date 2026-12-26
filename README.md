@@ -1,4 +1,4 @@
-# mini_submarine
+# Robot de détection et de localisation des fuites dans les conduites 🤖
 Simulation ROS 2 Jazzy + Gazebo Harmonic d'un robot d'inspection de canalisations.
 
 ## Lancer
